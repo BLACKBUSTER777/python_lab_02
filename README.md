@@ -23,3 +23,4 @@ docker run --rm -it storage-app
 docker run --rm -it -v "%cd%\reports:/app/reports" -v "%cd%\data:/app/data" storage-app
 pytest -v
 python -m pytest -v
+```
