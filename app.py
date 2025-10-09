@@ -35,7 +35,7 @@ def get_user_devices() -> List[StorageDevice]:
             write_speed = float(input("Скорость записи (MB/s): "))
             access_time = float(input("Время доступа (мс): "))
         except ValueError:
-            print("⚠️  Ошибка ввода. Попробуйте снова.")
+            print(" Ошибка ввода. Попробуйте снова.")
             continue
 
         if dtype == "hdd":
