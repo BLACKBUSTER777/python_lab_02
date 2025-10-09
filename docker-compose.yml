@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  storage:
+    build: .
+    image: storage-app:latest
+    volumes:
+      - ./reports:/app/reports
+      - ./data:/app/data
+    tty: true
+    stdin_open: true
+    command: ["python", "app.py", "--volume", "10", "--operation", "read"]
